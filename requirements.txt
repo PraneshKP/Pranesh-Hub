@@ -1,4 +1,2 @@
 streamlit
 feedparser
-pandas
-scikit-learn
